@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -14 274 253">
+  <title>Alternating stacks and rectangles without the warp</title>
+  <rect width="250" height="225" fill="#fff"/>
+  <path d="M0 0v225 M50 0v225 M100 0v225 M150 0v225 M200 0v225 M250 0v225 M0 0h250 M0 25h250 M0 50h250 M0 75h250 M0 100h250 M0 125h250 M0 150h250 M0 175h250 M0 200h250 M0 225h250" fill="none" stroke="#000"/>
+  <g fill="none" stroke-width="6" stroke-opacity=".5" stroke-linejoin="round">
+    <path d="M25 0H175V25H25Z M75 125H225V150H75Z" stroke="#f00"/>
+    <path d="M75 50H175V100H75Z M125 175H225V225H125Z" stroke="#00f"/>
+  </g>
+  <g fill="#000">
+    <circle cx="25" cy="0" r="9.8"/>
+    <circle cx="175" cy="0" r="9.8"/>
+    <circle cx="25" cy="25" r="9.8"/>
+    <circle cx="175" cy="25" r="9.8"/>
+    <circle cx="75" cy="50" r="9.8"/>
+    <circle cx="175" cy="50" r="9.8"/>
+    <circle cx="75" cy="75" r="9.8"/>
+    <circle cx="175" cy="75" r="9.8"/>
+    <circle cx="75" cy="100" r="9.8"/>
+    <circle cx="175" cy="100" r="9.8"/>
+    <circle cx="75" cy="125" r="9.8"/>
+    <circle cx="225" cy="125" r="9.8"/>
+    <circle cx="75" cy="150" r="9.8"/>
+    <circle cx="225" cy="150" r="9.8"/>
+    <circle cx="125" cy="175" r="9.8"/>
+    <circle cx="225" cy="175" r="9.8"/>
+    <circle cx="125" cy="200" r="9.8"/>
+    <circle cx="225" cy="200" r="9.8"/>
+    <circle cx="125" cy="225" r="9.8"/>
+    <circle cx="225" cy="225" r="9.8"/>
+  </g>
+</svg>

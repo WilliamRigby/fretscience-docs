@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pentatonic Reference Sheet</title>
+  <style>
+    @page {
+      size: letter landscape;
+      margin: 0.32in 0.5in;
+    }
+
+    body {
+      margin: 0;
+      color: #111;
+      background: #fff;
+      font: 11pt/1.3 Arial, sans-serif;
+    }
+
+    main {
+      max-width: 10in;
+      margin: 0 auto;
+      padding: 0.32in 0.5in;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 22pt;
+    }
+
+    section {
+      margin-top: 0.11in;
+    }
+
+    h2 {
+      margin: 0 0 0.04in;
+      border-bottom: 1px solid #999;
+      padding-bottom: 0.04in;
+      font-size: 13pt;
+      break-after: avoid;
+    }
+
+    .shape-pair {
+      display: grid;
+      /* The stack SVGs share a viewBox height but have different widths. */
+      grid-template-columns: minmax(0, 201.4fr) minmax(0, 257.2fr);
+      gap: 0.25in;
+    }
+
+    .shape-pair figure {
+      min-width: 0;
+      width: 65%;
+    }
+
+    .shape-pair figure:last-child {
+      justify-self: end;
+    }
+
+    .rectangles figure:first-child img {
+      /* Use the major column's width while keeping the minor column's left edge. */
+      width: calc(257.2 / 201.4 * 100%);
+    }
+
+    figure {
+      margin: 0;
+      break-inside: avoid;
+    }
+
+    .extended figure + figure {
+      margin-top: 0.1in;
+    }
+
+    figcaption {
+      font-weight: bold;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .unwarped-pattern {
+      width: min(100%, 3.4in);
+      margin: 0 auto;
+    }
+
+    @media screen {
+      .sheet + .sheet {
+        margin-top: 0.32in;
+        padding-top: 0.32in;
+        border-top: 1px solid #999;
+      }
+    }
+
+    @media print {
+      .sheet + .sheet {
+        break-before: page;
+      }
+
+      body {
+        print-color-adjust: exact;
+      }
+
+      main {
+        max-width: none;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="sheet">
+      <h1>Pentatonic Reference Sheet</h1>
+
+      <section aria-labelledby="stacks-heading">
+        <h2 id="stacks-heading">Stack shapes</h2>
+        <div class="shape-pair">
+          <figure>
+            <figcaption>Minor</figcaption>
+            <img src="minor_stack.svg" alt="Minor pentatonic stack with scale degrees and bend arrows">
+          </figure>
+          <figure>
+            <figcaption>Major</figcaption>
+            <img src="major_stack.svg" alt="Major pentatonic stack with scale degrees and bend arrows">
+          </figure>
+        </div>
+      </section>
+
+      <section aria-labelledby="rectangles-heading">
+        <h2 id="rectangles-heading">Rectangle shapes</h2>
+        <div class="shape-pair rectangles">
+          <figure>
+            <figcaption>Minor</figcaption>
+            <img src="minor_rectangle.svg" alt="Minor pentatonic rectangle with 1 and 5 on the left and flat 3 and flat 7 on the right">
+          </figure>
+          <figure>
+            <figcaption>Major</figcaption>
+            <img src="major_rectangle.svg" alt="Major pentatonic rectangle with 6 and 3 on the left and 1 and 5 on the right">
+          </figure>
+        </div>
+      </section>
+
+      <section aria-labelledby="unwarped-heading">
+        <h2 id="unwarped-heading">Stack and Rectangle pattern without the warp:</h2>
+        <figure class="unwarped-pattern">
+          <img src="unwarped_stack_rectangle.svg" alt="Two red rectangles alternating with two blue stacks, each shifted along the fretboard">
+        </figure>
+      </section>
+    </article>
+
+    <article class="sheet">
+      <section aria-labelledby="forms-heading">
+        <h2 id="forms-heading">Five pentatonic forms</h2>
+        <figure>
+          <img src="pentatonic_forms.svg" alt="Five numbered pentatonic forms showing the stacks and rectangles across the standard-tuning warp">
+        </figure>
+      </section>
+
+      <section class="extended" aria-labelledby="extended-heading">
+        <h2 id="extended-heading">Extended pentatonic shapes</h2>
+        <figure>
+          <figcaption>Minor</figcaption>
+          <img src="extended_minor_pentatonic.svg" alt="Extended minor pentatonic fretboard diagram">
+        </figure>
+        <figure>
+          <figcaption>Major</figcaption>
+          <img src="extended_major_pentatonic.svg" alt="Extended major pentatonic fretboard diagram">
+        </figure>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
