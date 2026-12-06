@@ -1,6 +1,6 @@
 # FretScience pentatonic reference
 
-A two-page guitar reference sheet covering minor and major pentatonic stacks, rectangles, common bends, the five standard-tuning forms, and extended fretboard patterns. Open the [printable HTML sheet](pentatonic-reference.html) in Chrome to print it or save it as a US Letter landscape PDF.
+A two-page guitar reference sheet covering minor and major pentatonic stacks, rectangles, common bends, the five standard-tuning forms, and extended fretboard patterns. Open the [printable HTML sheet](index.html) in Chrome to print it or save it as a US Letter landscape PDF.
 
 ## Stack shapes
 
