@@ -1,0 +1,71 @@
+<svg style="display:block;width:100%;height:auto" xmlns="http://www.w3.org/2000/svg" viewBox="-31.4 -17 788.2 145.6">
+<g id="layer-board_fill">
+<rect x="0" y="0" width="725.4" height="111.6" fill="var(--fv-board, #FFFFFF)"/>
+</g>
+<g id="layer-strings">
+<line x1="0" y1="111.6" x2="725.4" y2="111.6" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="0" y1="83.7" x2="725.4" y2="83.7" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="0" y1="55.8" x2="725.4" y2="55.8" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="0" y1="27.9" x2="725.4" y2="27.9" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="0" y1="0" x2="725.4" y2="0" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+</g>
+<g id="layer-frets">
+<line x1="0" y1="0" x2="0" y2="111.6" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="55.8" y1="0" x2="55.8" y2="111.6" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="111.6" y1="0" x2="111.6" y2="111.6" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="167.4" y1="0" x2="167.4" y2="111.6" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="223.2" y1="0" x2="223.2" y2="111.6" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="279" y1="0" x2="279" y2="111.6" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="334.8" y1="0" x2="334.8" y2="111.6" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="390.6" y1="0" x2="390.6" y2="111.6" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="446.4" y1="0" x2="446.4" y2="111.6" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="502.2" y1="0" x2="502.2" y2="111.6" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="558" y1="0" x2="558" y2="111.6" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="613.8" y1="0" x2="613.8" y2="111.6" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="669.6" y1="0" x2="669.6" y2="111.6" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="725.4" y1="0" x2="725.4" y2="111.6" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+</g>
+<g id="layer-lines">
+<line x1="-27.9" y1="55.8" x2="753.3" y2="55.8" stroke="var(--fv-ink, #000000)" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g id="layer-shape_lines">
+<line x1="697.5" y1="55.8" x2="697.5" y2="27.9" stroke="var(--fv-stack, #0000FF)" stroke-width="7" stroke-linecap="round" stroke-opacity="0.5"/>
+<line x1="697.5" y1="27.9" x2="585.9" y2="27.9" stroke="var(--fv-stack, #0000FF)" stroke-width="7" stroke-linecap="round" stroke-opacity="0.5"/>
+<line x1="585.9" y1="27.9" x2="585.9" y2="55.8" stroke="var(--fv-stack, #0000FF)" stroke-width="7" stroke-linecap="round" stroke-opacity="0.5"/>
+<line x1="585.9" y1="55.8" x2="585.9" y2="83.7" stroke="var(--fv-stack, #0000FF)" stroke-width="7" stroke-linecap="round" stroke-opacity="0.5"/>
+<line x1="585.9" y1="83.7" x2="697.5" y2="83.7" stroke="var(--fv-stack, #0000FF)" stroke-width="7" stroke-linecap="round" stroke-opacity="0.5"/>
+<line x1="697.5" y1="83.7" x2="697.5" y2="55.8" stroke="var(--fv-stack, #0000FF)" stroke-width="7" stroke-linecap="round" stroke-opacity="0.5"/>
+<line x1="418.5" y1="27.9" x2="418.5" y2="0" stroke="var(--fv-stack, #0000FF)" stroke-width="7" stroke-linecap="round" stroke-opacity="0.5"/>
+<line x1="418.5" y1="0" x2="306.9" y2="0" stroke="var(--fv-stack, #0000FF)" stroke-width="7" stroke-linecap="round" stroke-opacity="0.5"/>
+<line x1="306.9" y1="0" x2="306.9" y2="27.9" stroke="var(--fv-stack, #0000FF)" stroke-width="7" stroke-linecap="round" stroke-opacity="0.5"/>
+<line x1="306.9" y1="27.9" x2="306.9" y2="55.8" stroke="var(--fv-stack, #0000FF)" stroke-width="7" stroke-linecap="round" stroke-opacity="0.5"/>
+<line x1="306.9" y1="55.8" x2="418.5" y2="55.8" stroke="var(--fv-stack, #0000FF)" stroke-width="7" stroke-linecap="round" stroke-opacity="0.5"/>
+<line x1="418.5" y1="55.8" x2="418.5" y2="27.9" stroke="var(--fv-stack, #0000FF)" stroke-width="7" stroke-linecap="round" stroke-opacity="0.5"/>
+<line x1="306.9" y1="83.7" x2="306.9" y2="55.8" stroke="var(--fv-stack, #0000FF)" stroke-width="7" stroke-linecap="round" stroke-opacity="0.5"/>
+<line x1="306.9" y1="55.8" x2="195.3" y2="55.8" stroke="var(--fv-stack, #0000FF)" stroke-width="7" stroke-linecap="round" stroke-opacity="0.5"/>
+<line x1="195.3" y1="55.8" x2="195.3" y2="83.7" stroke="var(--fv-stack, #0000FF)" stroke-width="7" stroke-linecap="round" stroke-opacity="0.5"/>
+<line x1="195.3" y1="83.7" x2="195.3" y2="111.6" stroke="var(--fv-stack, #0000FF)" stroke-width="7" stroke-linecap="round" stroke-opacity="0.5"/>
+<line x1="195.3" y1="111.6" x2="306.9" y2="111.6" stroke="var(--fv-stack, #0000FF)" stroke-width="7" stroke-linecap="round" stroke-opacity="0.5"/>
+<line x1="306.9" y1="111.6" x2="306.9" y2="83.7" stroke="var(--fv-stack, #0000FF)" stroke-width="7" stroke-linecap="round" stroke-opacity="0.5"/>
+</g>
+<g id="layer-notes">
+<circle cx="585.9" cy="27.9" r="10.607" fill="var(--fv-ink, #000000)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<circle cx="697.5" cy="27.9" r="10.607" fill="var(--fv-ink, #000000)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<circle cx="585.9" cy="55.8" r="10.607" fill="var(--fv-ink, #000000)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<circle cx="585.9" cy="83.7" r="10.607" fill="var(--fv-ink, #000000)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<circle cx="697.5" cy="83.7" r="10.607" fill="var(--fv-ink, #000000)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<circle cx="306.9" cy="0" r="10.607" fill="var(--fv-ink, #000000)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<circle cx="418.5" cy="0" r="10.607" fill="var(--fv-ink, #000000)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<circle cx="306.9" cy="27.9" r="10.607" fill="var(--fv-ink, #000000)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<circle cx="418.5" cy="27.9" r="10.607" fill="var(--fv-ink, #000000)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<circle cx="418.5" cy="55.8" r="10.607" fill="var(--fv-ink, #000000)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<circle cx="195.3" cy="55.8" r="10.607" fill="var(--fv-ink, #000000)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<circle cx="306.9" cy="55.8" r="10.607" fill="var(--fv-ink, #000000)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<circle cx="195.3" cy="83.7" r="10.607" fill="var(--fv-ink, #000000)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<circle cx="306.9" cy="83.7" r="10.607" fill="var(--fv-ink, #000000)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<circle cx="195.3" cy="111.6" r="10.607" fill="var(--fv-ink, #000000)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<circle cx="306.9" cy="111.6" r="10.607" fill="var(--fv-ink, #000000)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<circle cx="27.9" cy="55.8" r="10.607" fill="var(--fv-red, #D55E00)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<circle cx="697.5" cy="55.8" r="10.607" fill="var(--fv-red, #D55E00)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+</g>
+</svg>

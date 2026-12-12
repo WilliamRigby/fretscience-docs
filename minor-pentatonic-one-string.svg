@@ -1,0 +1,35 @@
+<svg style="display:block;width:100%;height:auto" xmlns="http://www.w3.org/2000/svg" viewBox="-17 -17 759.4 34">
+<g id="layer-strings">
+<line x1="0" y1="0" x2="725.4" y2="0" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+</g>
+<g id="layer-frets">
+<line x1="0" y1="-13.95" x2="0" y2="13.95" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="55.8" y1="-13.95" x2="55.8" y2="13.95" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="111.6" y1="-13.95" x2="111.6" y2="13.95" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="167.4" y1="-13.95" x2="167.4" y2="13.95" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="223.2" y1="-13.95" x2="223.2" y2="13.95" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="279" y1="-13.95" x2="279" y2="13.95" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="334.8" y1="-13.95" x2="334.8" y2="13.95" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="390.6" y1="-13.95" x2="390.6" y2="13.95" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="446.4" y1="-13.95" x2="446.4" y2="13.95" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="502.2" y1="-13.95" x2="502.2" y2="13.95" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="558" y1="-13.95" x2="558" y2="13.95" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="613.8" y1="-13.95" x2="613.8" y2="13.95" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="669.6" y1="-13.95" x2="669.6" y2="13.95" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<line x1="725.4" y1="-13.95" x2="725.4" y2="13.95" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+</g>
+<g id="layer-notes">
+<circle cx="27.9" cy="0" r="10.607" fill="var(--fv-red, #D55E00)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<text x="27.9" y="4.13" font-family="Arial" font-size="11.8" fill="var(--fv-note-text, #FFFFFF)" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="195.3" cy="0" r="10.607" fill="var(--fv-ink, #000000)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<g><polygon points="189.306,4.13 190.663,4.13 190.663,-4.602 189.306,-4.602" fill="var(--fv-note-text, #FFFFFF)"/><polygon points="190.663,-0.826 192.197,-1.18 193.377,-0.531 194.085,0.59 194.144,1.652 193.436,2.832 192.256,3.658 190.663,4.13 190.663,2.95 191.843,2.419 192.633,1.593 192.751,0.885 192.256,0.295 190.663,0.531" fill="var(--fv-note-text, #FFFFFF)"/><text x="194.734" y="4.13" font-family="Arial" font-size="11.8" fill="var(--fv-note-text, #FFFFFF)" text-anchor="start" font-weight="bold">3</text></g>
+<circle cx="306.9" cy="0" r="10.607" fill="var(--fv-ink, #000000)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<text x="306.9" y="4.13" font-family="Arial" font-size="11.8" fill="var(--fv-note-text, #FFFFFF)" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="418.5" cy="0" r="10.607" fill="var(--fv-ink, #000000)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<text x="418.5" y="4.13" font-family="Arial" font-size="11.8" fill="var(--fv-note-text, #FFFFFF)" text-anchor="middle" font-weight="bold">5</text>
+<circle cx="585.9" cy="0" r="10.607" fill="var(--fv-ink, #000000)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<g><polygon points="579.906,4.13 581.263,4.13 581.263,-4.602 579.906,-4.602" fill="var(--fv-note-text, #FFFFFF)"/><polygon points="581.263,-0.826 582.797,-1.18 583.977,-0.531 584.685,0.59 584.744,1.652 584.036,2.832 582.856,3.658 581.263,4.13 581.263,2.95 582.443,2.419 583.233,1.593 583.351,0.885 582.856,0.295 581.263,0.531" fill="var(--fv-note-text, #FFFFFF)"/><text x="585.334" y="4.13" font-family="Arial" font-size="11.8" fill="var(--fv-note-text, #FFFFFF)" text-anchor="start" font-weight="bold">7</text></g>
+<circle cx="697.5" cy="0" r="10.607" fill="var(--fv-red, #D55E00)" stroke="var(--fv-ink, #000000)" stroke-width="1"/>
+<text x="697.5" y="4.13" font-family="Arial" font-size="11.8" fill="var(--fv-note-text, #FFFFFF)" text-anchor="middle" font-weight="bold">1</text>
+</g>
+</svg>
